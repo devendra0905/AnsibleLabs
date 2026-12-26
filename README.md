@@ -7,7 +7,7 @@ Ansible learning and lab repository covering YAML playbooks, role structures, in
 - `ansible-commands.txt` — Important Ansible CLI commands reference
 - `ansible-httpd.yaml` — Playbook to install and configure HTTPD web server
 - `ansible-project` — Ansible project structure and lab configuration
-- `.github/workflows/` — Centralized CI/CD, lint, security scan, and `gh-pages` workflows
+- `.github/` — Centralized configuration and reusable GitHub Actions workflows connected to `CentralGitHubWorkflow`.
 - `README.md` — Project overview and documentation
 - `releasenotes.md` — Release notes and update history
 
