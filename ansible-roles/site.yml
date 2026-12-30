@@ -1,0 +1,6 @@
+---
+- name: Configure web servers with nginx_web role
+  hosts: webservers
+  become: true
+  roles:
+    - role: nginx_web
