@@ -2,6 +2,13 @@
 
 ## Release Notes
 
+**Date** - **30 December 2026**
+
+Modular Ansible Role & Documentation Sync
+- Added modular `nginx_web` role under `ansible-roles/` with `inventory/hosts.ini`, `site.yml`, `tasks/main.yml`, `handlers/main.yml`, `templates/index.html.j2`, and `defaults/main.yml`.
+- Synced `README.md` repository structure with actual paths (`ansible-httpd.yaml`, `ansible-project`, `ansible-roles/`, and `docs/AnsibleLabs-commands.txt`).
+
+---
 **Date** - **24 December 2026**
 
 - Renamed `ansible-imp-commands.yaml` to `ansible-commands.txt`.
